@@ -1,0 +1,7 @@
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.exe.config
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.exe
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\bin\Debug\RegistrationWithDB.pdb
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.csproj.AssemblyReference.cache
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.csproj.CoreCompileInputs.cache
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.exe
+C:\Users\Guanio.289257\Downloads\Guanio_Ashley_RegistrationWithDB\RegistrationWithDB\obj\Debug\RegistrationWithDB.pdb
